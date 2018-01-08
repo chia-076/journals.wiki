@@ -7,7 +7,7 @@ sh setuptools-0.6c11-py2.7.egg
 easy_install requests
 easy_install pip`
 
-Just in `case easy_install pip` was broken for some reason. 
+Just in case `easy_install pip` was broken for some reason. 
 
 Use the following 
 `python -m ensurepip`
